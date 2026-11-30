@@ -31,7 +31,7 @@ This repository contains the standalone presentation website for **[MiEarbuddy](
 
 ## 🚀 Live Website
 
-- **Production URL**: [https://miearbuddy.onrender.com](https://miearbuddy.onrender.com)
+- **Production URL**: [https://miearbuddy.vercel.app/](https://miearbuddy.vercel.app/)
 - **Windows Companion App**: [https://github.com/GhostFaith/MiEarbuddy](https://github.com/GhostFaith/MiEarbuddy)
 - **Latest Release**: [MiEarbuddy v1.0.0](https://github.com/GhostFaith/MiEarbuddy/releases/download/v1.0.0/MiEarbuddy.exe)
 
