@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://miearbuddy.onrender.com/sitemap.xml
+Sitemap: https://miearbuddy.vercel.app/sitemap.xml
