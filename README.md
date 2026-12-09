@@ -65,38 +65,6 @@ This repository contains the standalone presentation website for **[MiEarbuddy](
 
 ---
 
-## 💻 Local Development
-
-### Option 1: Native Node Server (No dependencies)
-```bash
-node serve.js
-# Preview live at http://localhost:3000
-```
-
-### Option 2: Vite Dev Server
-```bash
-npm install
-npm run dev
-```
-
----
-
-## 🌐 Deploy to Render
-
-This repository is ready for 1-click deployment on [Render](https://render.com):
-
-1. Go to **[Render Dashboard](https://dashboard.render.com)**.
-2. Click **New +** → **Static Site**.
-3. Connect `GhostFaith/MiEarbuddy-website`.
-4. Configure:
-   - **Name**: `miearbuddy`
-   - **Branch**: `main`
-   - **Build Command**: *(leave blank)*
-   - **Publish Directory**: `./` *(or leave blank for root)*
-5. Click **Create Static Site**.
-
----
-
 ## 📄 License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
